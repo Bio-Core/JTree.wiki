@@ -2,7 +2,7 @@
 * Current - sample_id in patient table
 * Proposed - patient_id in sample table
 </br>
-**Reasons**
+***Reasons*** </br>
 1. Current says that patient cannot exist without a sample
 2. Current says that we need to create a copy of a person for each sample
 3. Proposed will allow a person to have multiple samples with no duplicate data
