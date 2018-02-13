@@ -1,6 +1,7 @@
-# 1 Patient and Sample Relationship
+# 1. Patient and Sample Relationship
 * Current - sample_id in patient table
 * Proposed - patient_id in sample table
+</br>
 **Reasons**
 1. Current says that patient cannot exist without a sample
 2. Current says that we need to create a copy of a person for each sample
